@@ -56,7 +56,7 @@ Relevant Schema Selection
         ↓
 SQL Retrieval (filtered columns)
         ↓
-Groq-hosted LLM (LLaMA 70B / OSS 120B)
+Groq-hosted LLM (GPT-OSS 120B / 20B)
         ↓
 Answer + Latency Metrics
 ```
@@ -103,8 +103,8 @@ Answer + Latency Metrics
 
 ### LLMs (via Groq API)
 
-* **llama-3.3-70b-versatile**
-* **openai-oss-120b**
+* **openai/gpt-oss-120b**
+* **openai/gpt-oss-20b**
 
 The system supports **easy model switching** for comparison.
 
@@ -191,8 +191,8 @@ Edit `config.py`:
 
 ```python
 GROQ_API_KEY = "your_groq_api_key"
-MODEL_PRIMARY = "llama-3.3-70b-versatile"
-MODEL_SECONDARY = "openai-oss-120b"
+MODEL_PRIMARY = "openai/gpt-oss-120b"
+MODEL_SECONDARY = "openai/gpt-oss-20b"
 ```
 
 For production, this would be replaced by environment variables or a secrets manager.
