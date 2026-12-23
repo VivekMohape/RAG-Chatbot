@@ -49,7 +49,7 @@ init_schema()
 
 model_name = st.selectbox(
     "Select model",
-    ["llama-3.3-70b-versatile", "openai-oss-120b"]
+    ["openai/gpt-oss-120b", "openai/gpt-oss-20b"]
 )
 
 query = st.text_input("Ask a question")
